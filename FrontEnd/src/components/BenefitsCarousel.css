@@ -1,0 +1,63 @@
+.benefits-carousel-container {
+  background: #f7fff9;
+  padding: 50px 20px;
+  border-radius: 12px;
+}
+
+/* Title & Subtitle */
+.benefits-title {
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+.benefits-subtitle {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Slide Content */
+.benefit-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.benefit-image {
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.benefit-title {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.benefit-description {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #555;
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(27, 94, 32, 0.7);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+
+.benefits-section {
+  background-color: #f7fff9; 
+  padding-top: 50px;
+  padding-bottom: 50px;
+  margin-bottom: 40px;
+}

@@ -1,0 +1,48 @@
+.howitworks-brand-color {
+  color: #2e7d32 !important;
+}
+
+.how-it-works-section {
+  background-color: #f0f9f4; /* Same as WhyCleanlinessMatters */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.how-it-works-title {
+  font-weight: bold;
+  color: #1b5e20;
+  margin-bottom: 40px;
+}
+
+.how-it-works-step {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.how-it-works-icon {
+  font-size: 40px; /* Same for all */
+  height: 40px;
+  width: 40px;
+  margin-bottom: 15px;
+  color: #2e7d32;
+}
+
+.how-it-works-step h5 {
+  font-weight: bold;
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+.how-it-works-step p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
